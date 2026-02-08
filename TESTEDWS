@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br" class="__variable_53bdb5 antialiased bg-background">
+<head>
+<script src="https://multi.paradisepags.com/assets/js/one-click.js?v=1767839674" defer></script>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+
+<link rel="stylesheet" href="/f4-d/_next/static/css/b965627b86e6737e.css"/>
+
+<title>Cash No Pix</title>
+<meta name="description" content="Cash No Pix"/>
+
+<script src="/f4-d/_next/static/chunks/webpack-c9315b97ece041f1.js" async></script>
+<script src="/f4-d/_next/static/chunks/fd9d1056-bb367eba3fb38883.js" async></script>
+<script src="/f4-d/_next/static/chunks/117-a78904dffbdc9833.js" async></script>
+<script src="/f4-d/_next/static/chunks/main-app-c0855c716be80fb4.js" async></script>
+<script src="/f4-d/_next/static/chunks/896-321c6572481a96df.js" async></script>
+<script src="/f4-d/_next/static/chunks/712-9a5f8a1328cbc4d6.js" async></script>
+<script src="/f4-d/_next/static/chunks/app/upsell2/page-6789d6ebd023fa71.js" async></script>
+<script src="/f4-d/_next/static/chunks/204-e71200d93d1d980e.js" async></script>
+<script src="/f4-d/_next/static/chunks/app/layout-87fb0bcf9ab43779.js" async></script>
+
+</head>
+
+<body class="min-h-svh flex flex-col">
+
+<main class="min-h-[calc(100svh-4.375rem)] flex flex-col pb-[5.125rem]" style="opacity:0">
+
+<div class="pt-[18px] pb-[18px] px-mobile-18">
+  <div class="mx-auto min-w-[180px] w-full max-w-[37svh] rounded-[6px] overflow-hidden">
+    <div>
+      <vturb-smartplayer id="vid-69573bf92abd0da980e10e8f"
+        style="display:block;margin:0 auto;width:100%;max-width:400px;">
+      </vturb-smartplayer>
+    </div>
+  </div>
+</div>
+
+<!-- ===== DOWSELL INSERIDO ===== -->
+
+<div style="padding:20px;text-align:center">
+
+  <h2 style="font-size:22px;font-weight:700;margin-bottom:10px">
+    Antes de sair — oferta especial
+  </h2>
+
+  <p style="font-size:16px;margin-bottom:20px">
+    Acesse agora por apenas <strong>R$29,90</strong> com 40% de desconto.
+  </p>
+
+  <a href="https://ambienteseguro.org.ua/c/eb8a37d96d" style="
+    display:inline-block;
+    background:#16a34a;
+    color:white;
+    padding:16px 28px;
+    border-radius:8px;
+    font-size:18px;
+    font-weight:700;
+    text-decoration:none;
+    width:100%;
+    max-width:360px;
+  ">
+    Quero aproveitar o desconto agora
+  </a>
+
+  <p style="margin-top:12px;font-size:14px;opacity:.6;cursor:pointer"
+     onclick="window.location.href='/obrigado'">
+    Não quero essa oferta
+  </p>
+
+</div>
+
+</main>
+
+<footer class="fixed bottom-0 left-0 w-full bg-background px-mobile-18 h-[82px] pt-[19px] border-t border-black/20 z-[9999999]">
+<nav class="flex justify-around text-complementary-6">
+<!-- footer original mantido -->
+</nav>
+</footer>
+
+</body>
+</html>
